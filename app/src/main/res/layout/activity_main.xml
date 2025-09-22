@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp"
+    android:background="#FAFAFA"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Promedio Final del Estudiante"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#212121"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Nombre Alumno -->
+        <EditText
+            android:id="@+id/etNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre del alumno"
+            android:background="#EEEEEE"
+            android:padding="8dp"
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Teoría -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notas de Teoría (0-20):"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#37474F"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="8dp">
+
+            <EditText
+                android:id="@+id/ex1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Ex 1"
+                android:inputType="numberDecimal"
+                android:background="#EEEEEE"
+                android:padding="8dp"
+                android:textSize="14sp"
+                android:layout_marginEnd="6dp"/>
+
+            <EditText
+                android:id="@+id/ex2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Ex 2"
+                android:inputType="numberDecimal"
+                android:background="#EEEEEE"
+                android:padding="8dp"
+                android:textSize="14sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="12dp">
+
+            <EditText
+                android:id="@+id/ex3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Ex 3"
+                android:inputType="numberDecimal"
+                android:background="#EEEEEE"
+                android:padding="8dp"
+                android:textSize="14sp"
+                android:layout_marginEnd="6dp"/>
+
+            <EditText
+                android:id="@+id/ex4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Ex 4"
+                android:inputType="numberDecimal"
+                android:background="#EEEEEE"
+                android:padding="8dp"
+                android:textSize="14sp"/>
+        </LinearLayout>
+
+        <!-- Laboratorios -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notas de Laboratorios (0-20):"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#37474F"
+            android:layout_marginBottom="8dp" />
+
+        <!-- 4 filas x 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="8dp">
+
+            <EditText
+                android:id="@+id/lab1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="L1"
+                android:inputType="numberDecimal"
+                android:background="#EEEEEE"
+                android:padding="8dp"
+                android:textSize="14sp"
+                android:layout_marginEnd="6dp"/>
+
+            <EditText
+                android:id="@+id/lab2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="L2"
+                android:inputType="numberDecimal"
+                android:background="#EEEEEE"
+                android:padding="8dp"
+                android:textSize="14sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="8dp">
+
+            <EditText
+                android:id="@+id/lab3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="L3"
+                android:inputType="numberDecimal"
+                android:background="#EEEEEE"
+                android:padding="8dp"
+                android:textSize="14sp"
+                android:layout_marginEnd="6dp"/>
+
+            <EditText
+                android:id="@+id/lab4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="L4"
+                android:inputType="numberDecimal"
+                android:background="#EEEEEE"
+                android:padding="8dp"
+                android:textSize="14sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="8dp">
+
+            <EditText
+                android:id="@+id/lab5"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="L5"
+                android:inputType="numberDecimal"
+                android:background="#EEEEEE"
+                android:padding="8dp"
+                android:textSize="14sp"
+                android:layout_marginEnd="6dp"/>
+
+            <EditText
+                android:id="@+id/lab6"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="L6"
+                android:inputType="numberDecimal"
+                android:background="#EEEEEE"
+                android:padding="8dp"
+                android:textSize="14sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="12dp">
+
+            <EditText
+                android:id="@+id/lab7"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="L7"
+                android:inputType="numberDecimal"
+                android:background="#EEEEEE"
+                android:padding="8dp"
+                android:textSize="14sp"
+                android:layout_marginEnd="6dp"/>
+
+            <EditText
+                android:id="@+id/lab8"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="L8"
+                android:inputType="numberDecimal"
+                android:background="#EEEEEE"
+                android:padding="8dp"
+                android:textSize="14sp"/>
+        </LinearLayout>
+
+        <!-- Examen Sustitutorio (deshabilitado por defecto) -->
+        <EditText
+            android:id="@+id/etSustitutorio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Examen sustitutorio (si menor a 10.5)"
+            android:enabled="false"
+            android:inputType="numberDecimal"
+            android:background="#EEEEEE"
+            android:padding="8dp"
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Botón Calcular -->
+        <Button
+            android:id="@+id/btnCalcularPromedio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calcular Promedio"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="#0288D1"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnMostrarRanking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mostrar Ranking"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="#43A047"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Resultados -->
+        <TextView
+            android:id="@+id/tvResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resultado aquí"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#212121"
+            android:padding="8dp" />
+
+        <TextView
+            android:id="@+id/tvRanking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ranking no calculado aún"
+            android:textSize="14sp"
+            android:textColor="#424242"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+</ScrollView>
